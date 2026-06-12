@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Información</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='estilos.css') }}">
+</head>
+<body>
+
+    <h1>Información de los Servicios Públicos</h1>
+
+    {% for dato in datos %}
+    <div class="tarjeta">
+
+        <h2>{{ dato[1] }}</h2>
+
+        <img src="{{ dato[3] }}" alt="{{ dato[1] }}">
+
+        <p>{{ dato[2] }}</p>
+
+    </div>
+    {% endfor %}
+
+    <h2>Comentarios</h2>
+
+    <h3>¿Qué te pareció el sitio web?</h3>
+
+    <h4>¡Nos ayudaría mucho tu opinión, gracias!</h4>
+
+    <form action="/comentario" method="POST">
+
+        <input
+            type="text"
+            name="usuario"
+            placeholder="Nombre completo"
+            required
+        >
+
+        <br><br>
+
+        <textarea
+            name="comentario"
+            placeholder="Escribe tu comentario aquí..."
+            rows="5"
+            cols="50"
+            required
+        ></textarea>
+
+        <br><br>
+
+        <button type="submit">Enviar</button>
+
+    </form>
+
+    <br>
+
+    <a href="/">
+        <button type="button">Regresar</button>
+    </a>
+
+</body>
+</html>

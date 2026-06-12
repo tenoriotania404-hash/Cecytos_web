@@ -1,0 +1,133 @@
+body{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background:hsl(108, 65%, 70%);
+    text-align:center;
+}
+
+h1{
+    color:#181919;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+form{
+    width:400px;
+    margin:auto;
+    padding:20px;
+    background:rgb(173, 220, 180);
+    border-radius:10px;
+}
+
+input, textarea{
+    width:90%;
+    margin:10px;
+    padding:10px;
+}
+
+button{
+    background:#71a46f;
+    color:rgb(13, 23, 14);
+    border:none;
+    padding:10px 20px;
+    cursor:pointer;
+}
+
+table{
+    margin:auto;
+    width:90%;
+    border-collapse:collapse;
+}
+
+th,td{
+    border:1px solid black;
+    padding:10px;
+}
+.contenedor{
+    width: 400px;
+    margin: 100px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px gray;
+}
+
+.contenedor h1{
+    color: red;
+}
+
+.contenedor p{
+    font-size: 18px;
+}
+
+.contenedor button{
+    background: #51c77e;
+    color: rgb(4, 15, 5);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.tarjeta{
+    background: white;
+    width: 80%;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.2);
+}
+
+.tarjeta h2{
+    text-align: center;
+    color: #274e2f;
+}
+
+.tarjeta img{
+    width: 100%;
+    max-width: 500px;
+    display: block;
+    margin: 15px auto;
+    border-radius: 10px;
+}
+
+.tarjeta p{
+    text-align: justify;
+    line-height: 1.7;
+}
+
+form{
+    text-align: center;
+}
+
+input,
+textarea{
+    width: 60%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid gray;
+}
+
+button{
+    padding: 10px 20px;
+    background: #0ea035;
+    color: rgb(235, 233, 233);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover{
+    background: #0ea035;
+}
+.imagen_inicio{
+    text-align: center;
+    margin-top: 30px;
+}
+
+.imagen_inicio img{
+    width: 400px;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.3);
+}
+
+
+

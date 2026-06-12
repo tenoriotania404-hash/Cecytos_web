@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CECYTOSWEB</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='estilos.css') }}">
+</head>
+<body>
+    <h1>CECYTOS WEB</h1>
+    <h3>Es un sitio web realizada por un grupo de estudiantes del Plantel CECYTEM, Villa victoria;
+        en el cual tiene como objetivo dar a conocer los servicios mas necesarios en cualquier comunidad.
+    </h3>
+    <div class="menu">
+        <a href="/formulario">
+        <button>Ingresar como Usuario</button></a>
+
+    <a href="/admin">
+    <button>Ingresar como Administrador</button>
+    </a>
+
+    </div>
+    <div class="imagen_inicio">
+        <img src="{{ url_for('static', filename='cecytem.jpg') }}" alt="CECYTEM">
+    </div>
+</body>
+</html>

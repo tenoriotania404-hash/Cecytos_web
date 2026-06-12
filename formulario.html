@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='estilos.css') }}">
+</head>
+<body>
+
+    <h2>Registro de Usuario</h2>
+    <form action="/guardar" method="POST">
+        <input type="text" name="nombre" placeholder="Nombre" required>
+
+        <input type="text" name="comunidad" placeholder="Comunidad" required>
+
+        <input type="text" name="servicio" placeholder="Servicio más necesario" required>
+
+        <input type="password" name="password" placeholder="Contraseña" required>
+
+        <button type="submit">Registrar</button>
+
+    </form>
+    <br><br>
+
+<a href="/">
+    <button type="button">Regresar</button>
+</a>
+
+</body>
+</html>

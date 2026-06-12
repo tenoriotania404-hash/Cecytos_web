@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administrador</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='estilos.css') }}">
+</head>
+<body>
+    <h1>Acceso Administrador</h1>
+
+    <form action="/validar_admin" method="POST">
+        <input type="text" name="nombre" placeholder="Nombre">
+
+        <input type="text" name="grupo" placeholder="Grupo">
+
+        <input type="password" name="password" placeholder="Contraseña">
+
+        <input type="text" name="proyecto" placeholder="Proyecto">
+        <button>Entrar</button>
+    </form>
+<br><br>
+
+<a href="/">
+    <button type="button">Regresar</button>
+</a>
+</body>
+</html>

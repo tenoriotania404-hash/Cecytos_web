@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel Administrador</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='estilos.css') }}">
+</head>
+<body>
+
+<h1>Panel de Administrador</h1>
+
+<!-- USUARIOS -->
+
+<h2>Usuarios Registrados</h2>
+
+<table>
+
+    <tr>
+        <th>ID</th>
+        <th>Nombre</th>
+        <th>Comunidad</th>
+        <th>Servicio Necesario</th>
+        <th>Acción</th>
+    </tr>
+
+    {% for u in usuarios %}
+
+    <tr>
+
+        <td>{{ u[0] }}</td>
+        <td>{{ u[1] }}</td>
+        <td>{{ u[2] }}</td>
+        <td>{{ u[3] }}</td>
+
+        <td>
+
+            <a href="/eliminar/{{ u[0] }}">
+                <button class="btn-eliminar">
+                    Eliminar
+                </button>
+            </a>
+
+        </td>
+
+    </tr>
+
+    {% endfor %}
+
+</table>
+
+<hr>
+
+<!-- INFORMACION -->
+
+<h2>Información de la Comunidad</h2>
+
+{% for i in informacion %}
+
+<div class="tarjeta-admin">
+
+    <h3>{{ i[1] }}</h3>
+
+    {% if i|length > 3 %}
+        <img src="{{ i[3] }}" alt="Imagen">
+    {% endif %}
+
+    <p>{{ i[2] }}</p>
+
+    <a href="/editar/{{ i[0] }}">
+        <button class="btn-editar">
+            Editar
+        </button>
+    </a>
+
+    <a href="/eliminar_info/{{ i[0] }}">
+        <button class="btn-eliminar">
+            Eliminar
+        </button>
+    </a>
+
+</div>
+
+{% endfor %}
+
+<hr>
+
+<!-- COMENTARIOS -->
+
+<h2>💬 Comentarios de los Usuarios</h2>
+
+<table>
+
+    <tr>
+        <th>ID</th>
+        <th>Usuario</th>
+        <th>Comentario</th>
+        <th>Acción</th>
+    </tr>
+
+    {% for c in comentarios %}
+
+    <tr>
+
+        <td>{{ c[0] }}</td>
+        <td>{{ c[1] }}</td>
+        <td>{{ c[2] }}</td>
+
+        <td>
+
+            <a href="/eliminar_comentario/{{ c[0] }}">
+                <button class="btn-eliminar">
+                    Eliminar
+                </button>
+            </a>
+
+        </td>
+
+    </tr>
+
+    {% endfor %}
+
+</table>
+
+<br><br>
+
+<a href="/">
+    <button class="btn-cerrar">
+        Cerrar Sesión
+    </button>
+</a>
+
+</body>
+</html>
