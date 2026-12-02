@@ -1,27 +1,31 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CECYTOSWEB</title>
-    <link rel="stylesheet" href="{{ url_for('static', filename='estilos.css') }}">
-</head>
-<body>
-    <h1>CECYTOS WEB</h1>
-    <h3>Es un sitio web realizada por un grupo de estudiantes del Plantel CECYTEM, Villa victoria;
-        en el cual tiene como objetivo dar a conocer los servicios mas necesarios en cualquier comunidad.
-    </h3>
-    <div class="menu">
-        <a href="/formulario">
-        <button>Ingresar como Usuario</button></a>
 
-    <a href="/admin">
-    <button>Ingresar como Administrador</button>
-    </a>
+<!DOCTYPE html> <!-- Indica que el documento utiliza HTML5 -->
+<html lang="es"> <!-- Inicia el documento HTML e indica que el idioma es español -->
+<head> <!-- Contiene información y configuraciones de la página -->
+  <meta charset="UTF-8"> <!-- Permite mostrar correctamente acentos y caracteres especiales -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Adapta el ancho de la página al dispositivo -->
+  <title>Bienvenidos a EduSex</title> <!-- Establece el título que aparece en la pestaña del navegador -->
+  <link rel="stylesheet" href="estilos.css"> <!-- Conecta el archivo CSS que define el diseño visual -->
+</head> <!-- Cierra la sección de configuración de la página -->
 
-    </div>
-    <div class="imagen_inicio">
-        <img src="{{ url_for('static', filename='cecytem.jpg') }}" alt="CECYTEM">
-    </div>
-</body>
-</html>
+<body class="portada-body"> <!-- Inicia el contenido visible y aplica la clase de estilos portada-body -->
+  <header class="barra"> <!-- Crea la cabecera de la página con la clase barra -->
+    <a class="logo" href="index.html">Edu<span>Sex</span></a> <!-- Muestra el logotipo y permite volver a index.html al hacer clic -->
+  </header> <!-- Cierra la cabecera de la página -->
+
+  <main class="portada"> <!-- Define el contenido principal de la portada -->
+    <div class="portada-contenido"> <!-- Agrupa el texto y los elementos principales de la portada -->
+      <span class="etiqueta">CECyTEM Plantel Villa Victoria · Proyecto Escolar</span> <!-- Muestra una etiqueta con el nombre del plantel y el tipo de proyecto -->
+      <h1>Bienvenidos a <span>EduSex</span> CECyTE</h1> <!-- Presenta el título principal y permite aplicar estilos especiales a EduSex -->
+      <p>Un espacio juvenil para informarte, resolver dudas y conocer opciones de apoyo sobre el embarazo adolescente y la salud sexual.</p> <!-- Presenta una breve descripción del propósito del sitio -->
+      <br><p>Integrantes:<strong> Sajami Naora Solis Carbajal, Emmanuel Valdez Sanchez, Jose Eduardo Vilchis Arriaga, Tania Tenorio Severiano, Ximena Gonzalez Dominguez.</strong></p> <!-- Inserta un salto de línea y muestra los nombres de los integrantes en negritas -->
+      <p>Grupo: <strong>503</strong></p> <!-- Muestra el grupo escolar y resalta el número en negritas -->
+      <a class="boton boton-principal" href="acceso.html">Comenzar <span aria-hidden="true"></span></a> <!-- Crea el botón que lleva a inicio.html y oculta el span vacío a los lectores de pantalla -->
+    </div> <!-- Cierra el contenedor del contenido de la portada -->
+
+    <div class="portada-fondo" role="img" aria-label="Imagen de fondo que puedes personalizar"></div> <!-- Crea un espacio para una imagen de fondo y proporciona una descripción accesible -->
+  </main> <!-- Cierra el contenido principal -->
+
+  <footer class="pie">EduSex · CECyTEM Plantel Villa Victoria</footer> <!-- Muestra el pie de página con el nombre del sitio y del plantel -->
+</body> <!-- Cierra el contenido visible de la página -->
+</html> <!-- Finaliza el documento HTML -->
